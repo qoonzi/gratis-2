@@ -87,10 +87,33 @@ Lanjut ➜
 
 <script src="main.js"></script>
 
-</body>
+<!-- Musik -->
 <iframe
-src="music-player.html"
-id="musicFrame">
+id="music"
+src="music-player.html">
 </iframe>
+
+<!-- Semua halaman -->
+<iframe
+id="content"
+src="home.html">
+</iframe>
+
+<script>
+
+const page =
+document.getElementById("content");
+
+function openPage(url){
+
+page.src = url;
+
+}
+
+window.openPage = openPage;
+
+</script>
+
+</body>
 
 </html>
