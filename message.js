@@ -1,6 +1,6 @@
 const text = `
 
-Hai Uta ❤️
+Hai ❤️
 
 makasih ya, buat semua hal kecil yang mungkin ga selalu keliatan tapi selalu aku rasain. 🥹🫂 makasih udah sabar ngadepin aku, makasih udah bertahan, makasih udah tetep ada walaupun kadang sikap aku bikin kamu cape. 
 aku tau, ga jarang aku bikin kamu kecewa, entah lewat kata-kata, sikap, atau cara aku bereaksi. and i’m really sorry for that. 
